@@ -1,0 +1,12 @@
+onboarding:
+  version: "1.0"
+  venture_id: VEN-WORK-028
+  repository: Worldwidebro/worldwidebro-education-os
+  entrypoint: README.md
+  router: START-HERE.md
+  identity: WHOAMI.md
+  required_context: [README.md, WHOAMI.md, START-HERE.md, READING-ORDER.md, STATUS.md, WIKILINK.md]
+  lifecycle_states: [documented, implemented, tested, deployed, verified]
+  governance: {production_changes_require_approval: true, financial_actions_require_approval: true, legal_actions_require_approval: true, secrets_in_repository: prohibited}
+  status: in_progress
+  last_checked: "2026-12-03"

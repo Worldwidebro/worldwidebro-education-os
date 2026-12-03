@@ -22,3 +22,13 @@ Coming soon: https://${sector}-os.{domain}
 - [README.md](README.md) is the business and technical onboarding entry point.
 
 Refresh the count and links after material repository changes.
+
+## Onboarding and Ecosystem Navigation
+
+- [START-HERE.md](START-HERE.md)
+- [WHOAMI.md](WHOAMI.md)
+- [ONBOARDING-MANIFEST.yaml](ONBOARDING-MANIFEST.yaml)
+- [READING-ORDER.md](READING-ORDER.md)
+- [DAY-IN-THE-LIFE.md](DAY-IN-THE-LIFE.md)
+
+Cross-venture claims require authoritative verification through Company Brain and VEX.
