@@ -13,3 +13,12 @@ npm run dev
 
 ## Deployed
 Coming soon: https://${sector}-os.{domain}
+
+## Repository Index and Cross-Links
+
+- Last checked: 2026-12-02
+- Tracked file count: 103
+- [WIKILINK.md](WIKILINK.md) is the repository index and cross-link manifest.
+- [README.md](README.md) is the business and technical onboarding entry point.
+
+Refresh the count and links after material repository changes.
